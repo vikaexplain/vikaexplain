@@ -1,4 +1,4 @@
-ika
+Vika
 
 Product marketer
 
